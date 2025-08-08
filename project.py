@@ -1,7 +1,7 @@
 import numpy as np
 import cv2
 import base64
-from tf_keras import models
+from tensorflow.keras import models
 
 _model = None  # Global model instance
 
